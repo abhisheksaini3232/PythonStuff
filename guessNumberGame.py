@@ -24,7 +24,7 @@ while True:
         print("Too low!")
 
     count += 1
-    if count==5:
+    if count==7:
         print('Your chances are exhausted')
         break
 
